@@ -1,0 +1,9 @@
+{
+  "client_id": "https://renlise-muse.github.io/renlise-muse-oauth/oauth/client-samedomain.json",
+  "client_name": "Muse",
+  "client_uri": "https://renlise-muse.github.io/renlise-muse-oauth",
+  "redirect_uris": ["https://renlise-muse.github.io/renlise-muse-oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
